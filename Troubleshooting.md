@@ -16,4 +16,4 @@ Logs
 - Use `--verbose` or `--debug` CLI flags for detailed output
 
 Related:
-- See [Generate & Porter Format](/Generate-&-Porter-Format), [Sources: WordPress](lSources-Wordpress), and [Targets: Payload](/Targets-Payload).
+- See [Generate & Porter Format](/umi-labs/porter/wiki/Generate-&-Porter-Format), [Sources: WordPress](/umi-labs/porter/wiki/Sources:-Wordpress), and [Targets: Payload](/umi-labs/porter/wiki/Targets:-Payload).
