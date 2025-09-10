@@ -9,7 +9,7 @@ Recommended reading order:
 - [Migrate](/umi-labs/porter/wiki/Migrate)
 - [Sources: WordPress](/umi-labs/porter/wiki/Sources:-Wordpress)
 - [Targets: Payload](/umi-labs/porter/wiki/Targets:-Payload)
-- [Mapping (Interactive)](/umi-labs/porter/wiki/Mapping-Interactive)
+- [Mapping (Interactive)](/umi-labs/porter/wiki/Mapping-(Interactive))
 - [Development Guide](/umi-labs/porter/wiki/Development-Guide)
 - [Troubleshooting](/umi-labs/porter/wiki/Troubleshooting)
 
