@@ -1,7 +1,7 @@
 Porter is a high-performance, Rust-based CLI for migrating content between systems. It’s designed for internal developer use and optimized for repeatable, reliable migrations.
 
 Recommended reading order:
-- [Quick Start](#quick-start)
+- [Quick Start](/Quick-Start)
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Init Flow](#init-flow)
