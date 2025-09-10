@@ -18,7 +18,7 @@ porter init
 porter generate
 ```
 - Fetches source data per collection
-- Writes normalized porter-format JSON
+- Writes normalised porter-format JSON
 - Starts interactive mapping (default ON)
 - Persists mapping files
 
@@ -41,7 +41,7 @@ porter --version
 ```
 
 Pre-built binaries
-- See GitHub Releases
+- See [GitHub Releases](https://github.com/umi-labs/porter/releases)
 
 Build from source
 ```bash
