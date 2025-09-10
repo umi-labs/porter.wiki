@@ -16,4 +16,4 @@ Logs
 - Use `--verbose` or `--debug` CLI flags for detailed output
 
 Related:
-- See [Generate & Porter Format](#generate--porter-format), [Sources: WordPress](#sources-wordpress), and [Targets: Payload](#targets-payload).
+- See [Generate & Porter Format](/Generate-&-Porter-Format), [Sources: WordPress](lSources-Wordpress), and [Targets: Payload](/Targets-Payload).
