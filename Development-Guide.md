@@ -1,13 +1,13 @@
 Architecture
 - CLI-first
 - Plugin adapters for sources/targets
-- Porter format normalization → Interactive mapping → Target emission
+- Porter format normalisation → Interactive mapping → Target emission
 
 Policies
 - DRY: remove duplication and unused code
 - ≥ 75% combined unit + integration test coverage
-- Error handling with anyhow/thiserror
-- Async with tokio; retries/backoff; structured concurrency
+- Error handling with `anyhow`/`thiserror`
+- Async with `tokio`; retries/backoff; structured concurrency
 
 Testing
 ```bash
